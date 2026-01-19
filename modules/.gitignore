@@ -1,0 +1,6 @@
+.env
+__pycache__/git r
+modules/__pycache__/
+vector_stores/
+uploads/
+*.pyc
